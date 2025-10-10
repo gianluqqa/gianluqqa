@@ -1,25 +1,22 @@
-¡Hola! 👋
+👋 Hi, I'm Gian Luca Caravone
 
-Mi nombre es Gian Luca (Blake), y soy Full Stack Developer con especialización en Frontend y experiencia como QA Engineer. Mi trayectoria en desarrollo web me permitió comprender cómo se construyen aplicaciones robustas y eficientes, y eso me llevó a enfocarme también en QA: asegurar que cada producto digital funcione correctamente, sea confiable y brinde la mejor experiencia al usuario.
+I'm a QA Engineer with 2 years of experience in Quality Assurance and Full Stack Development, passionate about building reliable, high-quality digital products through precision, automation, and continuous improvement.
 
-Lo que puedo aportar:
+My background in software development gives me a deep understanding of how systems work under the hood, allowing me to design more effective test cases, identify root causes faster, and collaborate seamlessly with developers. I specialize in manual and automated testing, ensuring every release meets both functional and user expectations.
 
-Desarrollo Full Stack: React, Next.js, Node.js, Express.js, HTML, CSS, Tailwind, MongoDB, PostgreSQL.
+I’ve executed and designed test suites covering API, UI, functional, regression, and integration testing, using tools such as Cypress, Selenium, Postman, and Jest. I also bring experience in Agile environments (Scrum/Kanban), where I’ve contributed to sprints through structured test documentation, bug reporting, and cross-team communication.
 
-QA y testing: pruebas funcionales y no funcionales, manuales y automatizadas, gestión de incidencias y aseguramiento de calidad.
+Currently, I’m focused on strengthening my expertise in automation frameworks and QA strategy, with the goal of contributing to teams that value efficiency, scalability, and precision in software delivery.
 
-Colaboración efectiva con equipos de desarrollo para identificar problemas desde el inicio y optimizar procesos.
+💡 My mission: to bridge the gap between development and quality, ensuring that every product not only works — but works flawlessly.
 
-Experiencia en atención al cliente y gestión de sistemas, fortaleciendo habilidades de comunicación, empatía y resolución de problemas.
+🧠 Core Skills: Manual & Automated Testing, API & UI Testing, Test Design, Regression, CI/CD (basic), Agile QA
+🧰 Tools & Tech: Cypress, Selenium, Postman, Jest, React Testing Library, GitHub, Jira
+💼 Additional Skills: React, Node.js, Express, PostgreSQL, Tailwind CSS
+🌍 Languages: Spanish (native), English (C1)
 
-Mi enfoque profesional:
-Combino la visión de desarrollo con la mentalidad de QA. Esto significa que no solo puedo construir aplicaciones funcionales y atractivas, sino también asegurar que cada proyecto sea estable, eficiente y fácil de usar. Me apasiona resolver problemas, optimizar experiencias y contribuir a productos que realmente generen impacto.
+“Quality is not a phase — it’s a mindset built into every line of code.”
 
-Objetivo:
-Unirme a un equipo donde pueda aportar tanto desde el desarrollo como desde QA, aprender de los desafíos diarios y asegurar que cada producto entregue valor real a los usuarios.
-
-Saludos,
-Gian Luca Caravone
-gianlucacaravone55@gmail.com
-
-+54 341 214 9033
+📫 Let’s Connect:
+LinkedIn
+ · Email
