@@ -18,5 +18,6 @@ Currently, I’m focused on strengthening my expertise in automation frameworks 
 “Quality is not a phase — it’s a mindset built into every line of code.”
 
 📫 Let’s Connect:
-LinkedIn
- · Email
+- LinkedIn: https://www.linkedin.com/in/gian-luca-caravone-06463333a/
+- Email: gianlucacaravone55@gmail.com
+- Phone: (+54 9 341 214 9033)
